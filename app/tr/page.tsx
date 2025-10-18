@@ -1,0 +1,6 @@
+
+import KonfeksLanding from "@/components/KonfeksLanding";
+
+export default function Page() {
+  return <KonfeksLanding initialLang="tr" />;
+}
